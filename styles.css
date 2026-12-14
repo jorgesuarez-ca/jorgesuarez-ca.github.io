@@ -179,3 +179,33 @@
     background:linear-gradient(90deg,#082331 28%,rgba(8,35,49,.92) 43%,rgba(8,35,49,.74) 59%,rgba(8,35,49,.13) 82%,transparent);
   }
 }
+
+/* Skills overview and linked examples */
+.skill-intro .container{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:2.5rem;padding-block:4rem}
+.skill-intro h1{margin:0;font-size:clamp(2.7rem,4.5vw,3.65rem);text-wrap:balance}
+.skill-training{display:flex;gap:2rem;justify-content:space-between;align-items:flex-start}
+.skill-training p{margin:0;font-size:.93rem;line-height:1.65}
+.skill-training strong{color:var(--teal)}
+.skill-examples{background:var(--white);border-top:1px solid var(--line)}
+.skill-examples .container{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 2.5rem;padding-block:1rem 2.5rem}
+.skill-examples article{display:flex;flex-direction:column;align-items:flex-start;padding:2.1rem 0 2.3rem}
+.skill-examples article:nth-child(n+4){border-top:1px solid var(--line)}
+.skill-examples h2{font:600 1.2rem/1.35 var(--sans);letter-spacing:-.02em;margin:0 0 .65rem;color:var(--teal)}
+.skill-examples p{margin:0 0 1.25rem;line-height:1.65}
+.skill-examples .skill-tools{color:var(--ink);font-size:.94rem;font-weight:500;line-height:1.55;margin-bottom:.85rem}
+.skill-examples .text-link{margin-top:auto}
+@media(max-width:1100px){
+  .skill-intro .container{grid-template-columns:1fr;gap:1.6rem;padding-block:3rem}
+  .skill-training{justify-content:flex-start;gap:3.5rem}
+  .skill-examples .container{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .skill-examples article:nth-child(3){border-top:1px solid var(--line)}
+}
+@media(max-width:760px){
+  .skill-intro .container{padding-block:2.25rem;gap:1.25rem}
+  .skill-intro h1{font-size:clamp(2.1rem,8.5vw,2.8rem)}
+  .skill-training{display:grid;grid-template-columns:1fr;gap:.8rem}
+  .skill-examples .container{grid-template-columns:1fr;padding-block:0 1rem}
+  .skill-examples article{padding-block:1.6rem}
+  .skill-examples article:nth-child(2){border-top:1px solid var(--line)}
+  .toolkit-grid .inline-links{gap:.75rem 1.25rem}
+}
