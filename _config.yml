@@ -1,0 +1,7 @@
+title: Jorge Suárez Buenrostro
+description: Data science and commercial analytics in aviation, travel and product growth
+url: "https://jorgesuarez-ca.github.io"
+baseurl: ""
+theme: null
+exclude:
+  - README.md
