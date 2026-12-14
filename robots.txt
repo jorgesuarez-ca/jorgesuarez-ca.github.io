@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jorgesuarez-ca.github.io/sitemap.xml
