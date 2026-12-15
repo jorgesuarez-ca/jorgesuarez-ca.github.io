@@ -2,7 +2,231 @@
 layout: null
 permalink: /work/aeromexico-ancillary-revenue/
 ---
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ancillary revenue strategy &amp; growth | Jorge Suárez</title><meta name="description" content="Developed a strategy connecting portfolio segmentation, product development, distribution, pricing and performance measurement."><meta name="theme-color" content="#0c5a54"><link rel="canonical" href="https://jorgesuarez-ca.github.io/work/aeromexico-ancillary-revenue/"><meta property="og:type" content="website"><meta property="og:title" content="Ancillary revenue strategy &amp; growth | Jorge Suárez"><meta property="og:description" content="Developed a strategy connecting portfolio segmentation, product development, distribution, pricing and performance measurement."><meta property="og:url" content="https://jorgesuarez-ca.github.io/work/aeromexico-ancillary-revenue/"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Jorge Suárez", "url": "https://jorgesuarez-ca.github.io", "sameAs": ["https://www.linkedin.com/in/jorgesuarez-data-analytics-scientist/", "https://github.com/jorgesuarezbuenrostro"], "description": "Economist and analytics professional connecting data science, pricing, revenue strategy and product growth.", "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Niagara Falls Canada"}}</script></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container nav-wrap">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ancillary revenue strategy &amp; growth | Jorge Suárez</title><meta name="description" content="Developed a strategy connecting portfolio segmentation, product development, distribution, pricing and performance measurement."><meta name="theme-color" content="#0c5a54"><link rel="canonical" href="https://jorgesuarez-ca.github.io/work/aeromexico-ancillary-revenue/"><meta property="og:type" content="website"><meta property="og:title" content="Ancillary revenue strategy &amp; growth | Jorge Suárez"><meta property="og:description" content="Developed a strategy connecting portfolio segmentation, product development, distribution, pricing and performance measurement."><meta property="og:url" content="https://jorgesuarez-ca.github.io/work/aeromexico-ancillary-revenue/"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Jorge Suárez", "url": "https://jorgesuarez-ca.github.io", "sameAs": ["https://www.linkedin.com/in/jorgesuarez-data-analytics-scientist/", "https://github.com/jorgesuarezbuenrostro"], "description": "Economist and analytics professional connecting data science, pricing, revenue strategy and product growth.", "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Niagara Falls Canada"}}</script>
+<style>
+  .anc-case-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .anc-case-metrics > .anc-lead-metric { background: #eaf0e9; padding: .65rem .8rem; }
+  .anc-case-metrics strong { font-size: clamp(1.5rem, 3.4vw, 2.5rem); }
+  .anc-case-metrics small { display: inline-block; }
+  .anc-visual {
+    --anc-connector: #a6beb3;
+    background: #edf2ec;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: clamp(1rem, 3vw, 2rem);
+    margin-top: 1.5rem;
+  }
+  .anc-visual h3 {
+    font-family: var(--serif);
+    font-size: clamp(1.65rem, 3vw, 2.25rem);
+    font-weight: 400;
+    margin: 0 0 .75rem;
+  }
+  .anc-visual .anc-subtitle { color: var(--teal); font-weight: 600; margin-bottom: 1rem; }
+  .anc-pillars, .anc-timeline { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+  .anc-pillars, .anc-pillar, .anc-goal { position: relative; }
+  .anc-pillar { background: var(--white); border: 1px solid var(--line); border-radius: 4px; padding: .85rem; }
+  .anc-pillar svg { display: block; color: var(--teal); margin-bottom: .5rem; }
+  .anc-pillar h4 { font: 600 .8125rem/1.4 var(--sans); letter-spacing: .06em; color: var(--teal); margin: 0 0 .3rem; }
+  .anc-visual .anc-pillar p { color: var(--ink); font-weight: 600; margin: 0 0 .45rem; }
+  .anc-pillar ul { padding-left: 1.05rem; margin: 0; color: var(--muted); }
+  .anc-pillar li { margin: .25rem 0; padding-left: 0; }
+  .anc-pillar li, .anc-visual .anc-timeline p { font-size: .875rem; line-height: 1.55; }
+  .anc-visual .anc-goal {
+    width: fit-content;
+    max-width: 100%;
+    text-align: center;
+    margin: 2rem auto 1.75rem;
+    padding: .6rem 1rem;
+    border-radius: 4px;
+    background: var(--teal);
+    color: var(--white);
+    font-weight: 600;
+  }
+  .anc-goal::before {
+    content: "";
+    position: absolute;
+    top: -1rem;
+    left: 50%;
+    height: 1rem;
+    border-left: 1px solid var(--anc-connector);
+  }
+  .anc-roadmap-title { margin: 0 0 1.1rem; }
+  .anc-timeline { list-style: none; margin: 0; padding: 0; }
+  .anc-timeline li { position: relative; margin: 0; padding: 1rem 0 0; border-top: 2px solid var(--anc-connector); }
+  .anc-timeline li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -5px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--teal);
+  }
+  .anc-timeline .anc-planned { border-top-style: dashed; }
+  .anc-timeline .anc-planned::before { background: #edf2ec; border: 1px solid var(--teal); }
+  .anc-timeline h5 { font: 600 .9375rem/1.4 var(--sans); margin: 0 0 .4rem; color: var(--ink); }
+  .anc-timeline h5 span { color: var(--teal); }
+  .anc-visual .anc-stage-subtitle { color: var(--ink); font-weight: 600; margin: 0 0 .3rem; }
+  .anc-visual .anc-timeline p:not(.anc-stage-subtitle) { margin: 0; }
+  .anc-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0 0;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+  }
+  .anc-summary > div { display: flex; flex-direction: column; }
+  .anc-summary dt { font-size: .875rem; line-height: 1.45; color: var(--muted); }
+  .anc-summary dd { order: -1; margin: 0 0 .25rem; color: var(--teal); font: 400 clamp(1.45rem, 3vw, 2.15rem)/1.2 var(--serif); }
+  @media (min-width: 901px) {
+    .anc-pillars::after {
+      content: "";
+      position: absolute;
+      bottom: -1rem;
+      inset-inline: calc((100% - 1.5rem) / 6);
+      border-top: 1px solid var(--anc-connector);
+    }
+    .anc-pillar::after {
+      content: "";
+      position: absolute;
+      bottom: calc(-1rem - 1px);
+      left: 50%;
+      height: 1rem;
+      border-left: 1px solid var(--anc-connector);
+    }
+  }
+  @media (max-width: 900px) {
+    .anc-pillars, .anc-timeline { grid-template-columns: 1fr; }
+    .anc-timeline { gap: 0; }
+    .anc-timeline li, .anc-timeline .anc-planned {
+      padding: 0 0 1rem 1rem;
+      margin-left: 4px;
+      border-top: 0;
+      border-left: 2px solid var(--anc-connector);
+    }
+    .anc-timeline .anc-planned { border-left-style: dashed; padding-bottom: 0; }
+    .anc-timeline li::before { left: -5px; top: .25rem; }
+  }
+  @media (max-width: 760px) {
+    .anc-case-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .anc-case-metrics > div:nth-child(3) { padding-left: 0; border-left: 0; }
+    .sidebar-tags.anc-methods { display: block; }
+  }
+</style>
+</head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container nav-wrap">
       <a class="brand" href="/" aria-label="Jorge Suárez home"><span class="brand-mark" aria-hidden="true">JS</span><span>Jorge Suárez</span></a>
       <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
-      <nav id="site-nav" aria-label="Main navigation"><a class="nav-link" href="/about/">About</a><a class="nav-link active" href="/work/">Work</a><a class="nav-link" href="/skills/">Skills</a><a class="nav-link" href="/experience/">Experience</a><a class="nav-link nav-connect" href="/contact/">Connect</a></nav></div></header><main id="main"><div class="container case-top"><a class="breadcrumb" href="/work/">All selected work</a><span class="eyebrow">Professional case</span><h1>Growing the ancillary product portfolio</h1><p class="case-question">How can product strategy, customer touchpoints and commercial effectiveness grow ancillary revenue?</p><p class="case-meta">Aeroméxico<span aria-hidden="true"> · </span>Reported portfolio results · 2015 vs. 2014</p></div><section class="container case-metrics" aria-label="Case results"><div><strong>+81%</strong><span>product revenue, 2015 vs. 2014</span></div><div><strong>+18%</strong><span>fee revenue, 2015 vs. 2014</span></div><div><strong>+20 pp</strong><span>products’ share of revenue, 2010–2015</span></div></section><div class="container case-layout"><aside class="case-sidebar"><div class="sidebar-inner"><span class="eyebrow">In this case</span><nav aria-label="Case contents"><a href="#context">The business question</a><a href="#role">My contribution</a><a href="#approach">Approach</a><a href="#outcomes">Results & interpretation</a><a href="#evidence">Original evidence</a></nav><div class="sidebar-tags"><h2>Methods & focus</h2><ul class="tags"><li>Revenue strategy</li><li>Pricing</li><li>Product development</li></ul></div><a class="download-link" href="/assets/aeromexico-ancillary-selected-slides.pdf">Download the original slides<small>4 slides · PDF</small></a><a class="button button-outline" href="https://github.com/jorgesuarezbuenrostro/Jorge-Suarez-Buenrostro-/tree/main/case-studies/aeromexico-ancillary-revenue" target="_blank" rel="noopener noreferrer">View the GitHub case</a></div></aside><div class="case-content"><section class="case-block" id="context"><span class="eyebrow">Context</span><h2>The business question</h2><p>Ancillary revenue combined service fees with optional travel products. Growth required understanding the portfolio mix, creating relevant offers and making those offers available across the customer journey.</p></section><section class="case-block" id="role"><span class="eyebrow">My contribution</span><h2>What I worked on</h2><p>I developed and presented the portfolio segmentation, strategic framework, action plan and performance analysis for a large Aeroméxico convention. My work connected product development, pricing, distribution and performance measurement.</p></section><section class="case-block" id="approach"><span class="eyebrow">Approach</span><h2>How I approached it</h2><ul class="action-list"><li>Segmented the portfolio into fees and products to compare their different growth patterns.</li><li>Mapped purchase opportunities across booking, check-in, the airport, the flight and the period after travel.</li><li>Organized the strategy around products, touchpoints and commercial effectiveness.</li><li>Translated the framework into a 2016 roadmap covering new offers, channel expansion, pricing, analytics and ecommerce optimization.</li></ul></section><section class="case-block result-block" id="outcomes"><span class="eyebrow">Results & interpretation</span><h2>What the evidence shows</h2><ul class="outcomes-list"><li>The presentation reported 81% product revenue growth and 18% fee revenue growth in 2015 versus 2014.</li><li>Products increased from 6% to 26% of ancillary revenue between 2010 and 2015.</li><li>The framework connected growth in the offer and distribution with improving how effectively purchase opportunities converted into revenue.</li></ul></section><section class="case-block" id="evidence"><span class="eyebrow">Original evidence</span><h2>Review the work</h2><p>Open a figure to inspect it at full size. The GitHub case includes further evidence, methodology and attribution.</p><div class="evidence-grid"><figure class="evidence-figure"><button type="button" class="figure-open" data-image="/assets/ancillaries-02-reported-performance.png" data-caption="Reported growth in products and fees, 2015 versus 2014." aria-label="Enlarge figure: Reported growth in products and fees, 2015 versus 2014."><img src="/assets/ancillaries-02-reported-performance.png" alt="Reported growth in products and fees, 2015 versus 2014." loading="lazy"><span>Enlarge figure</span></button><figcaption>Reported growth in products and fees, 2015 versus 2014.</figcaption></figure><figure class="evidence-figure"><button type="button" class="figure-open" data-image="/assets/ancillaries-03-portfolio-mix.png" data-caption="Products’ revenue share increased from 6% to 26% between 2010 and 2015." aria-label="Enlarge figure: Products’ revenue share increased from 6% to 26% between 2010 and 2015."><img src="/assets/ancillaries-03-portfolio-mix.png" alt="Products’ revenue share increased from 6% to 26% between 2010 and 2015." loading="lazy"><span>Enlarge figure</span></button><figcaption>Products’ revenue share increased from 6% to 26% between 2010 and 2015.</figcaption></figure><figure class="evidence-figure"><button type="button" class="figure-open" data-image="/assets/ancillaries-01-strategy.png" data-caption="Products, customer touchpoints and commercial effectiveness." aria-label="Enlarge figure: Products, customer touchpoints and commercial effectiveness."><img src="/assets/ancillaries-01-strategy.png" alt="Products, customer touchpoints and commercial effectiveness." loading="lazy"><span>Enlarge figure</span></button><figcaption>Products, customer touchpoints and commercial effectiveness.</figcaption></figure><figure class="evidence-figure"><button type="button" class="figure-open" data-image="/assets/ancillaries-04-action-plan.png" data-caption="The historical 2016 action plan." aria-label="Enlarge figure: The historical 2016 action plan."><img src="/assets/ancillaries-04-action-plan.png" alt="The historical 2016 action plan." loading="lazy"><span>Enlarge figure</span></button><figcaption>The historical 2016 action plan.</figcaption></figure></div><div class="method-note"><h3>Reading these results</h3><p>These are reported business portfolio results involving cross-functional execution. The 2016 action plan documents priorities at that time. A 20 percentage-point mix change is distinct from a 20% relative increase.</p><a class="text-link" href="https://github.com/jorgesuarezbuenrostro/Jorge-Suarez-Buenrostro-/tree/main/case-studies/aeromexico-ancillary-revenue" target="_blank" rel="noopener noreferrer">Read the source and methodology</a></div></section></div></div><section class="next-case"><div class="container"><span class="eyebrow">Explore another case</span><h2><a class="" href="/work/aeromexico-price-elasticity/">Price elasticity &amp; revenue risk</a></h2></div></section></main><footer class="site-footer"><div class="container footer-main"><div><a class="footer-name" href="/">Jorge Suárez</a><p>Data science, commercial analytics & product growth.<br>Ontario, Canada.</p></div><div class="footer-links"><a class="" href="https://www.linkedin.com/in/jorgesuarez-data-analytics-scientist/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="" href="https://github.com/jorgesuarezbuenrostro" target="_blank" rel="noopener noreferrer">GitHub</a><a class="" href="/contact/">Connect</a></div></div><div class="container footer-bottom"><span>© 2026 Jorge Suárez</span><span>Evidence, business context and clear decisions.</span></div></footer><dialog class="figure-dialog" id="figure-dialog"><div class="dialog-top"><p id="figure-title">Evidence</p><button type="button" class="dialog-close" aria-label="Close enlarged figure">Close</button></div><img id="dialog-image" alt=""><p id="dialog-caption"></p></dialog></body></html>
+      <nav id="site-nav" aria-label="Main navigation"><a class="nav-link" href="/about/">About</a><a class="nav-link active" href="/work/">Work</a><a class="nav-link" href="/skills/">Skills</a><a class="nav-link" href="/experience/">Experience</a><a class="nav-link nav-connect" href="/contact/">Connect</a></nav></div></header><main id="main"><div class="container case-top"><a class="breadcrumb" href="/work/">All selected work</a><span class="eyebrow">Professional case</span><h1>Building and scaling an ancillary revenue business from scratch</h1><p class="case-question">How can an airline build and scale an ancillary revenue business from scratch by offering the right product, at the right price, through the right channel and at the right moment in the customer journey?</p><p class="case-meta">Aeroméxico<span aria-hidden="true"> · </span>Reported portfolio results · 2015 vs. 2014</p></div><section class="container case-metrics anc-case-metrics" aria-label="Case results">
+  <div class="anc-lead-metric"><strong>USD 140M</strong><span>Annual ancillary revenue portfolio<br><small>Business built and scaled under my leadership</small></span></div>
+  <div><strong>+81%</strong><span>Product revenue growth<br><small>2015 vs. 2014</small></span></div>
+  <div><strong>+18%</strong><span>Fee revenue growth<br><small>2015 vs. 2014</small></span></div>
+  <div><strong>+20 pp</strong><span>Products’ share of total ancillary revenue<br><small>2010–2015</small></span></div>
+</section><div class="container case-layout"><aside class="case-sidebar"><div class="sidebar-inner"><span class="eyebrow">In this case</span><nav aria-label="Case contents"><a href="#context">The business question</a><a href="#role">My contribution</a><a href="#approach">Approach</a><a href="#outcomes">Results & interpretation</a><a href="#evidence">Original evidence</a></nav><div class="sidebar-tags anc-methods"><h2>Methods & focus</h2><ul class="tags">
+<li>Revenue strategy</li>
+<li>Revenue optimization</li>
+<li>Pricing</li>
+<li>Product development</li>
+<li>Business development</li>
+<li>Business intelligence</li>
+<li>Strategic planning</li>
+<li>Customer journey analytics</li>
+<li>Conversion optimization</li>
+<li>Global implementation</li>
+<li>Cross-functional leadership</li>
+<li>Multicultural leadership</li>
+</ul></div><a class="download-link" href="/assets/aeromexico-ancillary-selected-slides.pdf">Download the original slides<small>4 slides · PDF</small></a><a class="button button-outline" href="https://github.com/jorgesuarezbuenrostro/Jorge-Suarez-Buenrostro-/tree/main/case-studies/aeromexico-ancillary-revenue" target="_blank" rel="noopener noreferrer">View the GitHub case</a></div></aside><div class="case-content"><section class="case-block" id="context"><span class="eyebrow">Context</span><h2>The business question</h2>
+<p>Aeroméxico had existing service fees but lacked a dedicated ancillary revenue function, consolidated performance reporting and an integrated product strategy.</p>
+<p>The challenge was to build the business from scratch, establishing the organizational structure, team, analytical capabilities, commercial policies and product portfolio.</p>
+<p>Growth required understanding customer behaviour and purchasing patterns to determine which products to offer, at what price, through which channels and at which stage of the travel experience to maximize revenue and enhance customer value, while adapting the strategy to different international markets.</p>
+</section><section class="case-block" id="role"><span class="eyebrow">My contribution</span><h2>What I worked on</h2>
+<p>I built Aeroméxico’s dedicated ancillary revenue function from scratch, establishing its organizational structure, multidisciplinary team, analytical and reporting frameworks, commercial policies and business strategy.</p>
+<p>I led a multicultural team of approximately 25 professionals, coordinating with Revenue Management, Sales, Marketing, Technology, Distribution and Airport Operations to develop and implement ancillary products across Aeroméxico’s global network.</p>
+<p>My responsibilities included product development, pricing strategy, revenue forecasting, budgeting, distribution, commercial policies and performance measurement, adapting implementation to local market requirements.</p>
+<p>I developed and presented the portfolio segmentation, strategic framework, action plan and performance analysis for a large Aeroméxico convention, connecting analytical insights with product strategy and commercial execution.</p>
+</section><section class="case-block" id="approach"><span class="eyebrow">Approach</span><h2>How I approached it</h2>
+<ul class="action-list">
+<li>Established the ancillary revenue function from scratch, defining its organizational structure, team responsibilities and business objectives.</li>
+<li>Established data collection, revenue classification, performance reporting, KPIs and forecasting capabilities to support data-driven decision-making.</li>
+<li>Developed the business strategy, financial plans and commercial policies required to build and scale the ancillary revenue portfolio across international markets.</li>
+<li>Segmented the portfolio into fees and products to compare their revenue contribution and growth patterns.</li>
+<li>Analyzed customer behaviour, purchasing patterns and revenue performance across different customer touchpoints.</li>
+<li>Mapped purchase opportunities across booking, pre-departure communications, check-in, the airport, the flight and the period after travel.</li>
+<li>Identified opportunities to optimize pricing, product placement, distribution channels and conversion rates throughout the customer journey.</li>
+<li>Organized the strategy around three pillars: products, touchpoints and commercial effectiveness.</li>
+<li>Coordinated multidisciplinary and multicultural teams to implement products, pricing structures and commercial policies across Aeroméxico’s global network, adapting to local market requirements.</li>
+<li>Translated the framework into a 2016 roadmap covering new offers, channel expansion, pricing, analytics, personalization and e-commerce optimization.</li>
+</ul>
+<p>The strategy evolved through three stages: building the foundations of the ancillary revenue business, scaling the product portfolio and its distribution across the global network, and planning the next stage of commercial effectiveness through pricing, personalization, analytics and conversion optimization.</p>
+<section class="anc-visual" aria-labelledby="anc-visual-title">
+  <span class="eyebrow">STRATEGIC FRAMEWORK</span>
+  <h3 id="anc-visual-title">Building and scaling an ancillary revenue business</h3>
+  <p class="anc-subtitle">Three strategic pillars</p>
+  <div class="anc-pillars">
+    <section class="anc-pillar">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h9l7 7-8 8-8-8z M8 9h.1"/></svg>
+      <h4>PRODUCTS</h4>
+      <p>What to offer</p>
+      <ul>
+<li>Product development</li>
+<li>Customer relevance</li>
+<li>Pricing strategy</li>
+      </ul>
+    </section>
+    <section class="anc-pillar">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18h8a4 4 0 0 0 0-8H9a3 3 0 0 1 0-6h9 M15 1l3 3-3 3 M3 18h.1"/></svg>
+      <h4>TOUCHPOINTS</h4>
+      <p>Where and when</p>
+      <ul>
+<li>Customer journey</li>
+<li>Distribution channels</li>
+<li>Purchase opportunities</li>
+      </ul>
+    </section>
+    <section class="anc-pillar">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5 M4 19h16 M7 15l4-4 3 2 5-6"/></svg>
+      <h4>EFFECTIVENESS</h4>
+      <p>How to optimize</p>
+      <ul>
+<li>Analytics &amp; reporting</li>
+<li>Conversion optimization</li>
+<li>Personalization</li>
+      </ul>
+    </section>
+  </div>
+  <p class="anc-goal">Revenue Optimization &amp; Customer Value</p>
+  <h4 class="eyebrow anc-roadmap-title">MULTI-YEAR STRATEGIC ROADMAP</h4>
+  <ol class="anc-timeline">
+    <li>
+      <h5><span>2010–2012</span> — Building</h5>
+      <p class="anc-stage-subtitle">Establishing the foundations</p>
+      <p>Business function, team, data, KPIs, policies and initial portfolio.</p>
+    </li>
+    <li>
+      <h5><span>2013–2015</span> — Scaling</h5>
+      <p class="anc-stage-subtitle">Expanding the business</p>
+      <p>New products, distribution channels, touchpoints and global implementation.</p>
+    </li>
+    <li class="anc-planned">
+      <h5><span>2016 onwards</span> — Optimizing</h5>
+      <p class="anc-stage-subtitle">Strategic roadmap</p>
+      <p>Pricing, bundling, personalization, analytics and conversion.</p>
+    </li>
+  </ol>
+  <dl class="anc-summary">
+    <div><dt>Annual ancillary revenue portfolio</dt><dd>USD 140M</dd></div>
+    <div><dt>Products’ share of total ancillary revenue, 2010–2015</dt><dd>6% → 26%</dd></div>
+  </dl>
+</section>
+</section><section class="case-block result-block" id="outcomes"><span class="eyebrow">Results & interpretation</span><h2>What the evidence shows</h2>
+<ul class="outcomes-list">
+<li>Established a dedicated ancillary revenue function from scratch, including its team, analytical capabilities, commercial policies and integrated product strategy.</li>
+<li>Over the course of my leadership, Aeroméxico’s ancillary revenue portfolio reached approximately USD 140 million annually.</li>
+<li>The presentation reported 81% product revenue growth and 18% fee revenue growth in 2015 versus 2014.</li>
+<li>Products increased from 6% to 26% of total ancillary revenue between 2010 and 2015, representing a 20-percentage-point increase.</li>
+<li>The strategy connected product development, pricing, customer touchpoints and commercial effectiveness to increase revenue opportunities across the customer journey.</li>
+<li>Global implementation required coordination across multicultural teams, distribution partners and local market operations.</li>
+</ul>
+</section><section class="case-block" id="evidence"><span class="eyebrow">Original evidence</span><h2>Review the work</h2><p>Open a figure to inspect it at full size. The GitHub case includes further evidence, methodology and attribution.</p><div class="evidence-grid"><figure class="evidence-figure"><button type="button" class="figure-open" data-image="/assets/ancillaries-02-reported-performance.png" data-caption="Reported growth in products and fees, 2015 versus 2014." aria-label="Enlarge figure: Reported growth in products and fees, 2015 versus 2014."><img src="/assets/ancillaries-02-reported-performance.png" alt="Reported growth in products and fees, 2015 versus 2014." loading="lazy"><span>Enlarge figure</span></button><figcaption>Reported growth in products and fees, 2015 versus 2014.</figcaption></figure><figure class="evidence-figure"><button type="button" class="figure-open" data-image="/assets/ancillaries-03-portfolio-mix.png" data-caption="Products’ revenue share increased from 6% to 26% between 2010 and 2015." aria-label="Enlarge figure: Products’ revenue share increased from 6% to 26% between 2010 and 2015."><img src="/assets/ancillaries-03-portfolio-mix.png" alt="Products’ revenue share increased from 6% to 26% between 2010 and 2015." loading="lazy"><span>Enlarge figure</span></button><figcaption>Products’ revenue share increased from 6% to 26% between 2010 and 2015.</figcaption></figure><figure class="evidence-figure"><button type="button" class="figure-open" data-image="/assets/ancillaries-01-strategy.png" data-caption="Products, customer touchpoints and commercial effectiveness." aria-label="Enlarge figure: Products, customer touchpoints and commercial effectiveness."><img src="/assets/ancillaries-01-strategy.png" alt="Products, customer touchpoints and commercial effectiveness." loading="lazy"><span>Enlarge figure</span></button><figcaption>Products, customer touchpoints and commercial effectiveness.</figcaption></figure><figure class="evidence-figure"><button type="button" class="figure-open" data-image="/assets/ancillaries-04-action-plan.png" data-caption="The historical 2016 action plan." aria-label="Enlarge figure: The historical 2016 action plan."><img src="/assets/ancillaries-04-action-plan.png" alt="The historical 2016 action plan." loading="lazy"><span>Enlarge figure</span></button><figcaption>The historical 2016 action plan.</figcaption></figure></div><div class="method-note"><h3>Reading these results</h3><p>These are reported business portfolio results involving cross-functional execution. The 2016 action plan documents priorities at that time. A 20 percentage-point mix change is distinct from a 20% relative increase.</p><a class="text-link" href="https://github.com/jorgesuarezbuenrostro/Jorge-Suarez-Buenrostro-/tree/main/case-studies/aeromexico-ancillary-revenue" target="_blank" rel="noopener noreferrer">Read the source and methodology</a></div></section></div></div><section class="next-case"><div class="container"><span class="eyebrow">Explore another case</span><h2><a class="" href="/work/aeromexico-price-elasticity/">Price elasticity &amp; revenue risk</a></h2></div></section></main><footer class="site-footer"><div class="container footer-main"><div><a class="footer-name" href="/">Jorge Suárez</a><p>Data science, commercial analytics & product growth.<br>Ontario, Canada.</p></div><div class="footer-links"><a class="" href="https://www.linkedin.com/in/jorgesuarez-data-analytics-scientist/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="" href="https://github.com/jorgesuarezbuenrostro" target="_blank" rel="noopener noreferrer">GitHub</a><a class="" href="/contact/">Connect</a></div></div><div class="container footer-bottom"><span>© 2026 Jorge Suárez</span><span>Evidence, business context and clear decisions.</span></div></footer><dialog class="figure-dialog" id="figure-dialog"><div class="dialog-top"><p id="figure-title">Evidence</p><button type="button" class="dialog-close" aria-label="Close enlarged figure">Close</button></div><img id="dialog-image" alt=""><p id="dialog-caption"></p></dialog></body></html>
