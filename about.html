@@ -4,7 +4,17 @@ permalink: /about/
 ---
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About | Jorge Suárez</title><meta name="description" content="Economics, commercial experience and a Master of Data Analytics with Distinction. Learn about Jorge Suárez’s background and practical toolkit."><meta name="theme-color" content="#0c5a54"><link rel="canonical" href="https://jorgesuarez-ca.github.io/about/"><meta property="og:type" content="website"><meta property="og:title" content="About | Jorge Suárez"><meta property="og:description" content="Economics, commercial experience and a Master of Data Analytics with Distinction. Learn about Jorge Suárez’s background and practical toolkit."><meta property="og:url" content="https://jorgesuarez-ca.github.io/about/"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Jorge Suárez", "url": "https://jorgesuarez-ca.github.io", "sameAs": ["https://www.linkedin.com/in/jorgesuarez-data-analytics-scientist/", "https://github.com/jorgesuarezbuenrostro"], "description": "Economist and analytics professional connecting data science, pricing, revenue strategy and product growth.", "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Niagara Falls Canada"}}</script>
 <style>
-  .about-profile .page-intro { padding-bottom: clamp(1.5rem, 3.5vw, 3rem); }
+  .about-profile .page-intro {
+    position: relative;
+    padding-bottom: clamp(1.5rem, 3.5vw, 3rem);
+  }
+  .about-profile .page-intro::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: clamp(.75rem, 1.75vw, 1.5rem);
+    border-top: 1px solid var(--line);
+  }
   .about-profile .about-aside .about-education { margin-bottom: 0; }
   .about-profile .about-education h2 { margin-bottom: .55rem; }
   .about-profile .about-education h2:not(:first-of-type) { margin-top: 1rem; }
